@@ -1,84 +1,174 @@
-🛒 E-Commerce Order Management System (Java)
-📌 Overview
+# 🛒 E-Commerce Order Management System (Java)
 
-This project is a Java-based E-Commerce Order Management System that simulates real-world functionalities like cart handling, order processing, payment, coupons, fraud detection, and concurrency management.
+## 📌 Overview
+This project is a **Java-based E-Commerce Order Management System** designed to simulate real-world backend operations of an online shopping platform.
 
-It is designed using modular architecture with separate layers for models, services, and concurrency control.
+It demonstrates core concepts like:
+- Object-Oriented Programming (OOP)
+- Modular Architecture
+- Service Layer Design
+- Concurrency Handling
 
-🚀 Features
-🛍️ Add / Remove items from cart
-📦 Order creation and tracking
-💳 Payment processing
-🎟️ Coupon application system
-🛡️ Fraud detection mechanism
-🔒 Concurrency handling using Lock Manager
-📊 Order status management
-📂 Project Structure
+The system supports cart management, order processing, payments, coupon application, and fraud detection.
+
+---
+
+## 🎯 Key Highlights
+✔ Clean modular architecture (Model, Service, Concurrency)  
+✔ Real-world backend simulation  
+✔ Thread-safe operations using Lock Manager  
+✔ Scalable and extendable design  
+
+---
+
+## 🚀 Features
+
+### 🛍️ Cart Management
+- Add items to cart  
+- Remove items from cart  
+- Update item quantity  
+
+### 📦 Order Management
+- Create new orders  
+- Track order status  
+- Manage order lifecycle  
+
+### 💳 Payment Processing
+- Simulated payment handling  
+- Payment validation  
+
+### 🎟️ Coupon System
+- Apply discount coupons  
+- Validate coupon eligibility  
+
+### 🛡️ Fraud Detection
+- Detect suspicious transactions  
+- Prevent risky orders  
+
+### 🔒 Concurrency Control
+- Thread-safe operations  
+- Prevent race conditions using Lock Manager  
+
+### 📊 Order Status Tracking
+- Enum-based status handling (e.g., CREATED, PAID, SHIPPED, DELIVERED)
+
+---
+
+## 📂 Project Structure
 /concurrency
-    LockManager.java
+LockManager.java
 
 /model
-    CartItem.java
-    Order.java
-    OrderStatus.java
-    Product.java
-    User.java
+CartItem.java
+Order.java
+OrderStatus.java
+Product.java
+User.java
 
 /service
-    CartService.java
-    CouponService.java
-    FraudService.java
-    OrderService.java
-    PaymentService.java
-    ProductService.java
+CartService.java
+CouponService.java
+FraudService.java
+OrderService.java
+PaymentService.java
+ProductService.java
 
 Main.java
 module-info.java
 
-CartItem → Represents items in the cart
-Order → Stores order details
-OrderStatus → Enum for order states
-Product → Product details
-User → User information
-🔹 Services (/service)
-CartService → Handles cart operations
-CouponService → Applies discounts
-FraudService → Detects suspicious activities
-OrderService → Manages order lifecycle
-PaymentService → Processes payments
-ProductService → Handles product data
-🔹 Concurrency (/concurrency)
-LockManager → Ensures thread safety and prevents race conditions
-🔹 Main Components
-Main.java → Entry point of the application
-module-info.java → Defines module dependencies
-⚙️ Technologies Used
-Java (Core Java, OOP)
-Multithreading & Concurrency
-Modular Programming
-▶️ How to Run
-Clone the repository:
+
+---
+
+
+---
+
+## 🧠 Module Explanation
+
+### 🔹 Models (`/model`)
+These classes represent the core entities of the system:
+
+- **CartItem** → Represents items in the shopping cart  
+- **Order** → Stores order details and summary  
+- **OrderStatus** → Enum defining order states  
+- **Product** → Product information (price, name, etc.)  
+- **User** → User details  
+
+---
+
+### 🔹 Services (`/service`)
+Business logic is handled here:
+
+- **CartService** → Manages cart operations  
+- **CouponService** → Applies and validates coupons  
+- **FraudService** → Detects fraudulent activity  
+- **OrderService** → Handles order processing  
+- **PaymentService** → Processes payments  
+- **ProductService** → Manages product catalog  
+
+---
+
+### 🔹 Concurrency (`/concurrency`)
+- **LockManager** → Ensures thread-safe operations and prevents race conditions  
+
+---
+
+### 🔹 Main Components
+- **Main.java** → Entry point of the application  
+- **module-info.java** → Defines module dependencies  
+
+---
+
+## ⚙️ Technologies Used
+- **Java (Core Java)**
+- **Object-Oriented Programming (OOP)**
+- **Multithreading & Concurrency**
+- **Modular Programming**
+
+---
+
+## ▶️ How to Run
+
+### 1️⃣ Clone the repository
+```bash
 git clone <your-repo-link>
-Navigate to project directory:
+2️⃣ Navigate to project folder
 cd project-folder
-Compile:
+3️⃣ Compile the program
 javac Main.java
-Run:
+4️⃣ Run the application
 java Main
+📌 Sample Workflow
+User adds products to cart
+Applies coupon (optional)
+Proceeds to checkout
+Fraud check is performed
+Payment is processed
+Order is created and status updated
 📌 Use Cases
-Learning Java backend architecture
-Understanding service-layer design
-Practicing concurrency handling
-Preparing for coding interviews / case studies
+Practice Java backend development
+Learn service-layer architecture
+Understand concurrency in real systems
+Prepare for coding interviews (TCS NQT, product companies)
 🔮 Future Enhancements
-Database integration (MySQL / MongoDB)
-REST API using Spring Boot
-UI integration (React / Angular)
-Logging & monitoring
+🔗 Database integration (MySQL / MongoDB)
+🌐 REST API using Spring Boot
+🎨 Frontend integration (React / Angular)
+📊 Logging & Monitoring
+🔐 Authentication & Authorization
+💡 Learning Outcomes
+
+After completing this project, you will understand:
+
+How real-world backend systems are structured
+How to separate concerns using layers
+How to handle concurrency safely
+How services interact in an application
 👨‍💻 Author
 
-@sasidhar1029
+Sasidhar Reddy
+GitHub: @sasidhar1029
 
 📜 License
 
-This project is for educational purposes.
+This project is for educational purposes only.
+
